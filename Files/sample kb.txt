@@ -1,0 +1,70 @@
+﻿A knowledge base for an application serves as a self-service library of documentation, troubleshooting steps, and answers to frequently asked questions (FAQs). It helps end users solve problems without opening a support ticket and guides internal staff during troubleshooting.
+Here is a sample structured template for an application knowledge base.
+
+Application Knowledge Base: [CIC]
+1. Getting Started & Onboarding
+1.1 How to Set Up an Account
+* Objective: Guide new users through the initial account registration.
+* Prerequisites: A valid corporate email address and an invitation link from your manager.
+* Steps:
+   1. Open your web browser and navigate to https://[app-name].company.com.
+   2. Click on the Sign Up button in the top right corner.
+   3. Enter your corporate email address and create a password meeting the security criteria (minimum 12 characters, 1 number, 1 special character).
+   4. Click Submit. Check your inbox for a verification email.
+   5. Click the verification link in the email to activate your account.
+* Troubleshooting: If you do not receive the verification email within 5 minutes, check your Spam folder or click "Resend Email".
+1.2 Accessing the Mobile App
+* Objective: Download and configure the mobile version of the application.
+* Steps:
+   1. Open the Apple App Store or Google Play Store on your device.
+   2. Search for "[Application Name]" and tap Install.
+   3. Open the app and log in using your standard corporate single sign-on (SSO) credentials.
+   4. Complete the multi-factor authentication (MFA) prompt via Microsoft Authenticator / Duo.
+
+2. Core Features & "How-To" Guides
+2.1 Generating Monthly Reports
+* Objective: Export user data into a downloadable PDF or CSV file.
+* Steps:
+   1. Navigate to the Analytics Dashboard from the left-hand navigation sidebar.
+   2. Click on the Reports tab at the top of the page.
+   3. Select the date range for the previous month using the calendar picker.
+   4. Choose your desired output format: PDF (for presentation) or CSV (for data analysis).
+   5. Click the Generate Report button.
+   6. The download will start automatically. You can also find a historical record of this report under the Download History section.
+2.2 Managing Team Permissions (Admin Only)
+* Objective: Assign or revoke user access rights within a specific department.
+* Steps:
+   1. Go to the Admin Settings Panel.
+   2. Click on User Management.
+   3. Search for the specific employee by name or email.
+   4. Click the Edit Permissions icon next to their name.
+   5. Select the new role from the dropdown menu (e.g., Viewer, Editor, Administrator).
+   6. Click Save Changes.
+
+3. Troubleshooting & Error Messages
+3.1 Error Code: "403 - Forbidden Access"
+* What it means: Your current user account does not have the administrative clearance required to view this specific page or feature.
+* Quick Fixes:
+   * Check your login status: Verify you are logged into your corporate account and not a personal account.
+   * Clear Cache: Hard-refresh your browser (Ctrl + F5 on Windows, Cmd + Shift + R on Mac) to clear outdated permission tokens.
+   * Request Escalation: Contact your direct manager to confirm whether your role has been granted access to this module in the Admin Panel.
+3.2 Application is Loading Slowly or Freezing
+* What it means: The local browser storage is overloaded or there is a minor network connection latency.
+* Quick Fixes:
+   1. Close any unnecessary browser tabs or background applications.
+   2. Go to your browser settings, clear cookies and cached files for this specific site, and log back in.
+   3. Disable ad-blockers or heavy VPN extensions temporarily to check if they are interfering with application traffic.
+
+4. Frequently Asked Questions (FAQs)
+* Q: Can I access the application while offline?
+   * A: No. The application requires an active internet connection to securely sync data with our cloud infrastructure in real-time.
+* Q: How often is application data backed up?
+   * A: All system databases are automatically backed up every 24 hours at 02:00 AM UTC.
+* Q: Who do I contact if my problem isn't listed here?
+   * A: Please open a ticket via the IT Service Portal or email the internal helpdesk at support@[company].com.
+
+If you want to tailor this framework to your specific software, let me know:
+* Is this application for internal employees or external customers?
+* What specific core feature or common error message do you need drafted in detail?
+* Do you want to build this as an internal wiki (like Confluence/Notion) or an external self-service portal (like Zendesk)?
+I can help you flesh out the exact articles your users need.
